@@ -100,7 +100,7 @@ a { color: inherit; }
 
 /* Shared layout */
 .main-content { max-width: var(--max-width); margin: 0 auto; padding: 64px 28px 20px; }
-.hero-container { display: grid; grid-template-columns: 285px minmax(0, 1fr); gap: 52px; align-items: start; }
+.hero-container { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 52px; align-items: start; }
 .profile-sidebar {
   position: sticky; top: 94px;
   display: flex; flex-direction: column; align-items: center; text-align: center;
@@ -316,6 +316,7 @@ body.dark-mode .site-footer { border-color: var(--border); }
   .project-date-plain, .project-date-inline { white-space: normal; }
 }
 @media (max-width: 430px) {
+  .profile-sidebar { padding-inline: 14px; }
   .site-logo { font-size: .96rem; }
   .content-block h1 { font-size: 2rem; }
   .action-row { flex-direction: column; }
